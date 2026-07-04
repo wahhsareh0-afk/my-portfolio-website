@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Naw Hsar Eh Wah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <header>
+    <div class="nav-inner">
+      <a class="logo-btn" href="index.html">Naw Hsar Eh Wah<span>.</span></a>
+      <nav id="main-nav">
+        <a class="nav-btn" href="index.html">Home</a>
+        <a class="nav-btn" href="experience.html">Experience</a>
+        <a class="nav-btn" href="projects.html">Projects</a>
+        <a class="nav-btn" href="skills.html">Skills</a>
+        <a class="nav-btn" href="education.html">Education</a>
+        <a class="nav-btn" href="certificates.html">Certificates</a>
+        <a class="nav-btn" href="contact.html">Contact</a>
+        <button class="theme-btn" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle dark mode">
+          <span class="theme-icon"></span>
+        </button>
+      </nav>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="screen">
+      <div class="projects-page">
+        <p class="section-label">Projects</p>
+        <h1>Project Showcase</h1>
+        <p>Projects that showcase my skills in web development, UI/UX design, and problem-solving.</p>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-img" style="height:180px"><img src="photos/project_1.png" alt="Myanmar Yoe Yar Shop"></div>
+            <div class="project-body">
+              <div class="project-tags"><span class="ptag">Web Dev</span><span class="ptag">UI/UX</span></div>
+              <h3 class="project-title">Myanmar Yoe Yar Shop</h3>
+              <p class="project-desc">An e-commerce website for a Myanmar traditional products shop, built with HTML, CSS and JavaScript. Features product listings, a shopping cart, and a clean responsive layout optimised for mobile shoppers.</p>
+              <div class="project-links"><a href="https://myanmar-yoe-yar-shop.vercel.app/" target="_blank" rel="noopener">Live demo →</a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-img" style="height:180px"><img src="photos/project_2.png" alt="Sneaker Shop"></div>
+            <div class="project-body">
+              <div class="project-tags"><span class="ptag">Web Dev</span><span class="ptag">UI/UX</span></div>
+              <h3 class="project-title">Sneaker Shop</h3>
+              <p class="project-desc">A modern sneaker e-commerce storefront built with HTML, CSS and JavaScript. Showcases product cards, filtering, and a smooth shopping experience with a bold, brand-forward visual design.</p>
+              <div class="project-links"><a href="https://sneaker-ecommerce-shop.vercel.app/" target="_blank" rel="noopener">Live demo →</a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-img" style="height:180px"><img src="photos/project_3.png" alt="KimchiGo App"></div>
+            <div class="project-body">
+              <div class="project-tags"><span class="ptag">UI/UX</span><span class="ptag">Figma</span></div>
+              <h3 class="project-title">KimchiGo App</h3>
+              <p class="project-desc">A food delivery app UI concept designed end-to-end in Figma — from user flows and wireframes to a polished, component-based interface focused on fast ordering and a clean mobile experience.</p>
+              <div class="project-links"><a href="https://www.figma.com/design/yIKu6wD1lyMz0Giuy1Sccg/KimchiGo?node-id=0-1&t=UWdgy5nUlSm7iVUe-1" target="_blank" rel="noopener">View design →</a></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Naw Hsar Eh Wah<span>.</span></span>
+      <span class="footer-info">ICT Student · Rangsit University · Pathum Thani, Thailand</span>
+      <span class="footer-info">© 2026 · Built with curiosity</span>
+    </div>
+  </footer>
+
+</div>
+<script src="js/common.js"></script>
+</body>
+</html>
